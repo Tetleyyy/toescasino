@@ -1,0 +1,16 @@
+{
+  "name": "toescasino-security-tests",
+  "version": "1.0.0",
+  "description": "Security testing suite for Toes Casino",
+  "scripts": {
+    "test:rate-limit": "node rate_limit_test.js",
+    "test:all": "echo 'Run all security tests'",
+    "load-test": "artillery run artillery_config.yml"
+  },
+  "dependencies": {
+    "axios": "^1.6.0"
+  },
+  "devDependencies": {
+    "artillery": "^2.0.0"
+  }
+}
